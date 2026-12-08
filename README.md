@@ -1,6 +1,6 @@
 # Ondigi Denis Aming’a — portfolio
 
-Responsive portfolio built with Next.js and exported as a static site for GitHub Pages. It includes the portfolio sections, theme toggle, downloadable CV, project and article pages, and a contact form that opens a prefilled email draft.
+Responsive portfolio built with Next.js and exported as a static site for GitHub Pages. It includes a profile portrait, seven illustrated project cards, technical notes, a theme toggle, a downloadable CV and a contact form that opens a prefilled email draft.
 
 ## Publish on GitHub Pages
 
